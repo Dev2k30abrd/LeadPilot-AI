@@ -21,8 +21,8 @@
 - **Sensitive & ambiguous human handover:** 6/6
 - **Opt-out enforcement:** 1/1
 - **Simulated provider failure -> fallback:** PASS
-- **Mean local latency:** 111.95 ms
-- **P95 local latency:** 160.38 ms
+- **Mean local latency:** 226.39 ms
+- **P95 local latency:** 531.78 ms
 
 ## 3. Confusion Matrix (18 Primary Cases)
 

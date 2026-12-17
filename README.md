@@ -98,8 +98,11 @@ See [`.env.example`](.env.example). Never commit `.env` or API keys.
 | `GEMINI_API_KEY` | *(empty)* | Secondary fallback provider (Google Gemini) |
 | `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini model name |
 | `LEADPILOT_OFFLINE` | `0` | Force deterministic local extractor (`1`/`true`) |
+| `DATABASE_URL` | `sqlite:///./leadpilot.db` | SQLAlchemy database connection URL |
 | `LOW_CONFIDENCE_THRESHOLD` | `0.60` | Confidence threshold below which leads escalate to human review |
 | `MAX_AUTOMATED_MESSAGES_PER_LEAD` | `2` | Outbound automated message cap per lead |
+| `LLM_TIMEOUT_SECONDS` | `15.0` | Timeout in seconds for live LLM API calls |
+| `LLM_MAX_RETRIES` | `1` | Bounded retry count on transient LLM API errors |
 | `RATE_LIMIT_MAX_REQUESTS` | `60` | Max `/webhooks/leads` requests per window per client IP |
 | `RATE_LIMIT_WINDOW_SECONDS` | `60` | Sliding rate-limit window in seconds |
 
