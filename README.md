@@ -17,7 +17,7 @@ An end-to-end **AI Engineer (AI Workflows)** submission project demonstrating an
   - **Sensitive / Low-Confidence (`< 0.60`):** Escalated to `Handed Over` (`Human Review Queue`).
 - **Safety, Rate Limiting & PII Protection:** Immediate opt-out enforcement (including on duplicate repeat messages), prompt-injection resistance, message caps, sliding-window rate limiting (`429` + `Retry-After`), sanitized `error_queue`, and PII masking in `activities` and logs.
 - **Streamlit CRM Dashboard:** Pipeline table, temperature/status/search filters, lead inspection, audit trail, error queue viewer, and a built-in **Demo Lead Simulator**.
-- **Reproducible Evaluation & Tests:** 30 offline deterministic pytest cases and a 30-case (+3 probe) offline evaluation harness.
+- **Reproducible Evaluation & Tests:** 34 offline deterministic pytest cases and a 30-case (+3 probe) offline evaluation harness.
 
 ## Project Structure
 
@@ -85,6 +85,12 @@ Or omit `LEADPILOT_OFFLINE` with `OPENROUTER_API_KEY` / `GEMINI_API_KEY` set in 
 .venv\Scripts\Activate.ps1
 streamlit run app/dashboard.py
 ```
+
+### Streamlit Community Cloud Deployment Notes
+
+- **Entry point:** `app/dashboard.py`.
+- **Database path:** Local development uses `sqlite:///./leadpilot.db`. When running on a read-only or `/mount/src` container without `DATABASE_URL` set, LeadPilot automatically falls back to `/tmp/leadpilot.db` (ephemeral demo storage that resets across app restarts or redeployments). For persistent cloud storage, set `DATABASE_URL` in Streamlit Secrets to an external database (e.g., PostgreSQL).
+- **Python version:** Streamlit Community Cloud ignores `runtime.txt`; select **Python 3.11** in Streamlit Cloud **Advanced settings** when deploying or rebooting.
 
 ## Configuration (`.env`)
 
