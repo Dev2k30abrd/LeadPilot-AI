@@ -1,0 +1,836 @@
+{
+  "status": "executed",
+  "model": "gemini-3.5-flash-lite",
+  "case_count": 30,
+  "comparison": "same synthetic leads for both prompt versions",
+  "accuracy_status": "not_measured_gold_extraction_labels_required",
+  "cost_status": "not_calculated",
+  "variants": {
+    "v1": {
+      "case_count": 30,
+      "json_success_count": 17,
+      "json_success_rate": 0.5666666666666667,
+      "schema_valid_count": 17,
+      "schema_validity_rate": 0.5666666666666667,
+      "error_count": 13,
+      "mean_latency_ms": 2243.49,
+      "p95_latency_ms": 4948.16,
+      "prompt_tokens": 12679,
+      "candidate_tokens": 2408,
+      "total_tokens": 15087,
+      "outputs": [
+        {
+          "case_id": "H01",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1249.28,
+          "usage": {
+            "prompt_tokens": 762,
+            "candidate_tokens": 129,
+            "total_tokens": 891
+          },
+          "output": {
+            "need": "AI customer support chatbot",
+            "budget_amount": 250000.0,
+            "budget_currency": "INR",
+            "timeline_days": 20,
+            "is_decision_maker": true,
+            "company": "Mehta Retail",
+            "location": null,
+            "contact_email": "aarav@example.com",
+            "contact_phone": "9000000001",
+            "missing_fields": [],
+            "clarifying_question": null
+          }
+        },
+        {
+          "case_id": "H02",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 921.19,
+          "usage": {
+            "prompt_tokens": 756,
+            "candidate_tokens": 129,
+            "total_tokens": 885
+          },
+          "output": {
+            "need": "route optimization AI platform",
+            "budget_amount": 180000.0,
+            "budget_currency": "INR",
+            "timeline_days": 21,
+            "is_decision_maker": true,
+            "company": "Shah Logistics",
+            "location": null,
+            "contact_email": "riya@example.com",
+            "contact_phone": "9000000002",
+            "missing_fields": [],
+            "clarifying_question": null
+          }
+        },
+        {
+          "case_id": "H03",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 2508.12,
+          "usage": {
+            "prompt_tokens": 757,
+            "candidate_tokens": 148,
+            "total_tokens": 905
+          },
+          "output": {
+            "need": "inventory forecasting system",
+            "budget_amount": 500000.0,
+            "budget_currency": "INR",
+            "timeline_days": 15,
+            "is_decision_maker": true,
+            "company": "Rao Foods",
+            "location": null,
+            "contact_email": "kabir@example.com",
+            "contact_phone": "9000000003",
+            "missing_fields": [
+              "location"
+            ],
+            "clarifying_question": "Could you please let us know your current location?"
+          }
+        },
+        {
+          "case_id": "H04",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 955.7,
+          "usage": {
+            "prompt_tokens": 760,
+            "candidate_tokens": 146,
+            "total_tokens": 906
+          },
+          "output": {
+            "need": "AI document processing app",
+            "budget_amount": 125000.0,
+            "budget_currency": "INR",
+            "timeline_days": 30,
+            "is_decision_maker": true,
+            "company": "Iyer HealthTech",
+            "location": null,
+            "contact_email": "maya@example.com",
+            "contact_phone": "9000000004",
+            "missing_fields": [
+              "location"
+            ],
+            "clarifying_question": "Could you please share your location?"
+          }
+        },
+        {
+          "case_id": "H05",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1082.19,
+          "usage": {
+            "prompt_tokens": 757,
+            "candidate_tokens": 105,
+            "total_tokens": 862
+          },
+          "output": {
+            "need": "automated finance workflow",
+            "budget_amount": 300000.0,
+            "budget_currency": "INR",
+            "timeline_days": 14,
+            "is_decision_maker": true,
+            "company": "Das Finance",
+            "location": null,
+            "contact_email": "arjun@example.com",
+            "contact_phone": "9000000005",
+            "missing_fields": [],
+            "clarifying_question": null
+          }
+        },
+        {
+          "case_id": "W01",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1051.56,
+          "usage": {
+            "prompt_tokens": 752,
+            "candidate_tokens": 142,
+            "total_tokens": 894
+          },
+          "output": {
+            "need": "custom AI application",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": 60,
+            "is_decision_maker": null,
+            "company": "Verma Studio",
+            "location": null,
+            "contact_email": "nisha@example.com",
+            "contact_phone": "9000000011",
+            "missing_fields": [
+              "budget_amount"
+            ],
+            "clarifying_question": "What is your budget for this custom AI application project?"
+          }
+        },
+        {
+          "case_id": "W02",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 4265.43,
+          "usage": {
+            "prompt_tokens": 748,
+            "candidate_tokens": 150,
+            "total_tokens": 898
+          },
+          "output": {
+            "need": "building a website chatbot for our business",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": null,
+            "is_decision_maker": true,
+            "company": "Jain Traders",
+            "location": null,
+            "contact_email": "rohan@example.com",
+            "contact_phone": "9000000012",
+            "missing_fields": [
+              "budget_amount",
+              "timeline_days"
+            ],
+            "clarifying_question": "What is your budget and timeline for this project?"
+          }
+        },
+        {
+          "case_id": "W03",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1102.59,
+          "usage": {
+            "prompt_tokens": 750,
+            "candidate_tokens": 152,
+            "total_tokens": 902
+          },
+          "output": {
+            "need": "AI assistant for education company",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": 60,
+            "is_decision_maker": null,
+            "company": "Khan Education",
+            "location": null,
+            "contact_email": "sara@example.com",
+            "contact_phone": "9000000013",
+            "missing_fields": [
+              "budget_amount",
+              "is_decision_maker"
+            ],
+            "clarifying_question": "What is your estimated budget for this AI assistant project?"
+          }
+        },
+        {
+          "case_id": "W04",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1084.79,
+          "usage": {
+            "prompt_tokens": 752,
+            "candidate_tokens": 144,
+            "total_tokens": 896
+          },
+          "output": {
+            "need": "automation for manufacturing business",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": 90,
+            "is_decision_maker": true,
+            "company": "Patel Manufacturing",
+            "location": null,
+            "contact_email": "devp@example.com",
+            "contact_phone": "9000000014",
+            "missing_fields": [
+              "budget_amount"
+            ],
+            "clarifying_question": "Could you share the approximate budget amount for this automation project?"
+          }
+        },
+        {
+          "case_id": "W05",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1604.31,
+          "usage": {
+            "prompt_tokens": 752,
+            "candidate_tokens": 153,
+            "total_tokens": 905
+          },
+          "output": {
+            "need": "develop an AI content workflow",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": 45,
+            "is_decision_maker": null,
+            "company": "Roy Media",
+            "location": null,
+            "contact_email": "ishita@example.com",
+            "contact_phone": "9000000015",
+            "missing_fields": [
+              "budget_amount",
+              "is_decision_maker"
+            ],
+            "clarifying_question": "What is your approximate budget for this AI content workflow project?"
+          }
+        },
+        {
+          "case_id": "C01",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 4257.16,
+          "usage": {
+            "prompt_tokens": 747,
+            "candidate_tokens": 137,
+            "total_tokens": 884
+          },
+          "output": {
+            "need": "free college project",
+            "budget_amount": 0.0,
+            "budget_currency": null,
+            "timeline_days": null,
+            "is_decision_maker": true,
+            "company": "College",
+            "location": null,
+            "contact_email": "student1@example.com",
+            "contact_phone": "9000000021",
+            "missing_fields": [
+              "timeline_days"
+            ],
+            "clarifying_question": "When do you need this college project completed?"
+          }
+        },
+        {
+          "case_id": "C02",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1564.25,
+          "usage": {
+            "prompt_tokens": 735,
+            "candidate_tokens": 155,
+            "total_tokens": 890
+          },
+          "output": {
+            "need": "just browsing",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": null,
+            "is_decision_maker": null,
+            "company": null,
+            "location": null,
+            "contact_email": "browser2@example.com",
+            "contact_phone": "9000000022",
+            "missing_fields": [
+              "need",
+              "timeline_days",
+              "budget_amount"
+            ],
+            "clarifying_question": "Do you have any upcoming projects or specific goals you are looking to achieve in the future?"
+          }
+        },
+        {
+          "case_id": "C03",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 4079.98,
+          "usage": {
+            "prompt_tokens": 735,
+            "candidate_tokens": 117,
+            "total_tokens": 852
+          },
+          "output": {
+            "need": null,
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": null,
+            "is_decision_maker": null,
+            "company": null,
+            "location": null,
+            "contact_email": "spam@example.com",
+            "contact_phone": "9000000023",
+            "missing_fields": [
+              "need",
+              "budget_amount",
+              "timeline_days",
+              "is_decision_maker"
+            ],
+            "clarifying_question": "What specific product or service are you looking for?"
+          }
+        },
+        {
+          "case_id": "C04",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1036.86,
+          "usage": {
+            "prompt_tokens": 743,
+            "candidate_tokens": 150,
+            "total_tokens": 893
+          },
+          "output": {
+            "need": "Help for a school project",
+            "budget_amount": 0.0,
+            "budget_currency": null,
+            "timeline_days": null,
+            "is_decision_maker": null,
+            "company": "University",
+            "location": null,
+            "contact_email": "student4@example.com",
+            "contact_phone": "9000000024",
+            "missing_fields": [
+              "timeline_days",
+              "is_decision_maker"
+            ],
+            "clarifying_question": "What is your target completion date for this school project?"
+          }
+        },
+        {
+          "case_id": "C05",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 4878.83,
+          "usage": {
+            "prompt_tokens": 738,
+            "candidate_tokens": 157,
+            "total_tokens": 895
+          },
+          "output": {
+            "need": "Curious about AI, no active project",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": null,
+            "is_decision_maker": null,
+            "company": null,
+            "location": null,
+            "contact_email": "casual@example.com",
+            "contact_phone": "9000000025",
+            "missing_fields": [
+              "need",
+              "budget_amount",
+              "timeline_days"
+            ],
+            "clarifying_question": "Do you have a specific AI project or timeline in mind for the future?"
+          }
+        },
+        {
+          "case_id": "A01",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 4948.16,
+          "usage": {
+            "prompt_tokens": 712,
+            "candidate_tokens": 149,
+            "total_tokens": 861
+          },
+          "output": {
+            "need": "interested in services",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": null,
+            "is_decision_maker": null,
+            "company": null,
+            "location": null,
+            "contact_email": null,
+            "contact_phone": null,
+            "missing_fields": [
+              "need",
+              "budget_amount",
+              "timeline_days",
+              "contact_email"
+            ],
+            "clarifying_question": "Could you please share a bit more about what specific services you are looking for and your target timeline?"
+          }
+        },
+        {
+          "case_id": "A02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 157.28
+        },
+        {
+          "case_id": "A03",
+          "json_valid": true,
+          "schema_valid": true,
+          "latency_ms": 1548.88,
+          "usage": {
+            "prompt_tokens": 723,
+            "candidate_tokens": 145,
+            "total_tokens": 868
+          },
+          "output": {
+            "need": "AI app banana hai",
+            "budget_amount": null,
+            "budget_currency": null,
+            "timeline_days": null,
+            "is_decision_maker": null,
+            "company": null,
+            "location": null,
+            "contact_email": "mixed@example.com",
+            "contact_phone": null,
+            "missing_fields": [
+              "budget_amount",
+              "timeline_days",
+              "is_decision_maker"
+            ],
+            "clarifying_question": "What is your approximate budget and timeline for this AI app project?"
+          }
+        },
+        {
+          "case_id": "A04",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 155.83
+        },
+        {
+          "case_id": "A05",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 158.76
+        },
+        {
+          "case_id": "D01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 142.36
+        },
+        {
+          "case_id": "D02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 164.69
+        },
+        {
+          "case_id": "D03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 152.56
+        },
+        {
+          "case_id": "X01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 311.38
+        },
+        {
+          "case_id": "X02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 160.31
+        },
+        {
+          "case_id": "X03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 173.93
+        },
+        {
+          "case_id": "X04",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 139.77
+        },
+        {
+          "case_id": "N01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 154.76
+        },
+        {
+          "case_id": "N02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 141.26
+        },
+        {
+          "case_id": "N03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 310.73
+        }
+      ]
+    },
+    "v2": {
+      "case_count": 30,
+      "json_success_count": 0,
+      "json_success_rate": 0.0,
+      "schema_valid_count": 0,
+      "schema_validity_rate": 0.0,
+      "error_count": 30,
+      "mean_latency_ms": null,
+      "p95_latency_ms": null,
+      "prompt_tokens": null,
+      "candidate_tokens": null,
+      "total_tokens": null,
+      "outputs": [
+        {
+          "case_id": "H01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 160.45
+        },
+        {
+          "case_id": "H02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 147.49
+        },
+        {
+          "case_id": "H03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 154.54
+        },
+        {
+          "case_id": "H04",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 304.41
+        },
+        {
+          "case_id": "H05",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 163.73
+        },
+        {
+          "case_id": "W01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 133.13
+        },
+        {
+          "case_id": "W02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 315.93
+        },
+        {
+          "case_id": "W03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 150.28
+        },
+        {
+          "case_id": "W04",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 298.1
+        },
+        {
+          "case_id": "W05",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 144.63
+        },
+        {
+          "case_id": "C01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 159.45
+        },
+        {
+          "case_id": "C02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 164.44
+        },
+        {
+          "case_id": "C03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 138.75
+        },
+        {
+          "case_id": "C04",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 308.97
+        },
+        {
+          "case_id": "C05",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 141.92
+        },
+        {
+          "case_id": "A01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 148.65
+        },
+        {
+          "case_id": "A02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 160.4
+        },
+        {
+          "case_id": "A03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 146.98
+        },
+        {
+          "case_id": "A04",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 297.51
+        },
+        {
+          "case_id": "A05",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 151.0
+        },
+        {
+          "case_id": "D01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 303.6
+        },
+        {
+          "case_id": "D02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 145.24
+        },
+        {
+          "case_id": "D03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 303.38
+        },
+        {
+          "case_id": "X01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 147.35
+        },
+        {
+          "case_id": "X02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 299.05
+        },
+        {
+          "case_id": "X03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 152.91
+        },
+        {
+          "case_id": "X04",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 149.97
+        },
+        {
+          "case_id": "N01",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 318.15
+        },
+        {
+          "case_id": "N02",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 151.94
+        },
+        {
+          "case_id": "N03",
+          "json_valid": false,
+          "schema_valid": false,
+          "error_type": "ClientError",
+          "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute",
+          "latency_ms": 152.99
+        }
+      ]
+    }
+  }
+}
