@@ -169,6 +169,45 @@ def test_call_with_retry_retries_transient_errors(monkeypatch):
     assert len(non_transient_attempts) == 1
 
 
+def test_retry_exhaustion_and_timeout_fallback(monkeypatch):
+    from app.qualification import _call_with_retry
+    monkeypatch.setattr("app.qualification.time.sleep", lambda _s: None)
+
+    attempts = []
+
+    def always_timeout():
+        attempts.append(1)
+        raise TimeoutError("Request timed out")
+
+    with pytest.raises(TimeoutError):
+        _call_with_retry(always_timeout, max_retries=2)
+    assert len(attempts) == 3
+
+    monkeypatch.setenv("LEADPILOT_OFFLINE", "0")
+    monkeypatch.setenv("OPENROUTER_API_KEY", "dummy-or")
+    monkeypatch.setenv("GEMINI_API_KEY", "dummy-gem")
+    monkeypatch.setattr(
+        "app.qualification._qualify_openrouter",
+        lambda *_a, **_kw: (_ for _ in ()).throw(TimeoutError("OpenRouter timed out")),
+    )
+    monkeypatch.setattr(
+        "app.qualification._qualify_gemini",
+        lambda *_a, **_kw: (_ for _ in ()).throw(ValueError("Repair also failed")),
+    )
+
+    result, model, _, diag = qualify_with_diagnostics(
+        "Founder",
+        None,
+        None,
+        None,
+        "I am the founder. Need an AI chatbot, budget ₹200000, launch in 20 days.",
+    )
+    assert "demo-rules-v1" in model
+    assert diag["mode"] == "deterministic_fallback"
+    assert len(diag["provider_errors"]) == 2
+    assert result.need is not None
+
+
 @pytest.mark.parametrize(
     "message",
     [

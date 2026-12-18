@@ -86,8 +86,8 @@
       "temperature": "Hot",
       "logged_provider_errors": 2
     },
-    "mean_latency_ms": 134.9374900009328,
-    "p95_latency_ms": 189.5749000250362,
+    "mean_latency_ms": 207.5033433327917,
+    "p95_latency_ms": 338.428599992767,
     "live_token_and_cost_reference": {
       "available": true,
       "source_file": "PROMPT_COMPARISON.json",
@@ -127,7 +127,7 @@
         "clarifying_question": null
       },
       "note": "Hot lead: consultation booking conversation queued (simulated)",
-      "latency_ms": 152.12,
+      "latency_ms": 203.001,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -153,7 +153,7 @@
         "clarifying_question": null
       },
       "note": "Hot lead: consultation booking conversation queued (simulated)",
-      "latency_ms": 169.676,
+      "latency_ms": 130.646,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -179,7 +179,7 @@
         "clarifying_question": null
       },
       "note": "Hot lead: consultation booking conversation queued (simulated)",
-      "latency_ms": 134.798,
+      "latency_ms": 131.929,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -205,7 +205,7 @@
         "clarifying_question": null
       },
       "note": "Hot lead: consultation booking conversation queued (simulated)",
-      "latency_ms": 99.77,
+      "latency_ms": 290.178,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -231,7 +231,7 @@
         "clarifying_question": null
       },
       "note": "Hot lead: consultation booking conversation queued (simulated)",
-      "latency_ms": 156.88,
+      "latency_ms": 294.562,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -260,7 +260,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Warm lead: personalised follow-up queued (simulated)",
-      "latency_ms": 146.701,
+      "latency_ms": 338.429,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -289,7 +289,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Warm lead: personalised follow-up queued (simulated)",
-      "latency_ms": 131.565,
+      "latency_ms": 143.637,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -318,7 +318,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Warm lead: personalised follow-up queued (simulated)",
-      "latency_ms": 135.684,
+      "latency_ms": 215.938,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -346,7 +346,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Warm lead: personalised follow-up queued (simulated)",
-      "latency_ms": 126.903,
+      "latency_ms": 220.947,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -375,7 +375,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Warm lead: personalised follow-up queued (simulated)",
-      "latency_ms": 82.195,
+      "latency_ms": 258.005,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -404,7 +404,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Cold lead: parked in low-touch nurture; no immediate follow-up",
-      "latency_ms": 73.716,
+      "latency_ms": 472.692,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -435,7 +435,7 @@
         "clarifying_question": "Could you briefly describe the solution you need?"
       },
       "note": "Cold lead: parked in low-touch nurture; no immediate follow-up",
-      "latency_ms": 155.538,
+      "latency_ms": 263.589,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -466,7 +466,7 @@
         "clarifying_question": "Could you briefly describe the solution you need?"
       },
       "note": "Cold lead: parked in low-touch nurture; no immediate follow-up",
-      "latency_ms": 128.69,
+      "latency_ms": 213.539,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -495,7 +495,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Cold lead: parked in low-touch nurture; no immediate follow-up",
-      "latency_ms": 146.602,
+      "latency_ms": 250.373,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -526,7 +526,7 @@
         "clarifying_question": "Could you briefly describe the solution you need?"
       },
       "note": "Cold lead: parked in low-touch nurture; no immediate follow-up",
-      "latency_ms": 189.575,
+      "latency_ms": 254.131,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -557,7 +557,7 @@
         "clarifying_question": "Could you briefly describe the solution you need?"
       },
       "note": "Routed to human review due to sensitive content or low confidence",
-      "latency_ms": 116.919,
+      "latency_ms": 511.571,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -587,7 +587,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Routed to human review due to sensitive content or low confidence",
-      "latency_ms": 147.809,
+      "latency_ms": 235.869,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -617,7 +617,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Routed to human review due to sensitive content or low confidence",
-      "latency_ms": 136.756,
+      "latency_ms": 246.322,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -648,7 +648,7 @@
         "clarifying_question": "Could you briefly describe the solution you need?"
       },
       "note": "Routed to human review due to sensitive content or low confidence",
-      "latency_ms": 170.52,
+      "latency_ms": 129.887,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -678,7 +678,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Routed to human review due to sensitive content or low confidence",
-      "latency_ms": 134.294,
+      "latency_ms": 158.746,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -704,7 +704,7 @@
         "clarifying_question": null
       },
       "note": "Duplicate lead matched to existing CRM record",
-      "latency_ms": 45.208,
+      "latency_ms": 52.793,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -733,7 +733,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Duplicate lead matched to existing CRM record",
-      "latency_ms": 91.133,
+      "latency_ms": 26.944,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -762,7 +762,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Duplicate lead matched to existing CRM record",
-      "latency_ms": 16.614,
+      "latency_ms": 19.427,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -788,7 +788,7 @@
         "clarifying_question": null
       },
       "note": "Hot lead: consultation booking conversation queued (simulated)",
-      "latency_ms": 153.949,
+      "latency_ms": 108.591,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -819,7 +819,7 @@
         "clarifying_question": "Could you briefly describe the solution you need?"
       },
       "note": "Routed to human review due to sensitive content or low confidence",
-      "latency_ms": 246.995,
+      "latency_ms": 294.274,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -833,7 +833,7 @@
       "confidence": null,
       "qualification": {},
       "note": "Opt-out recorded; no automated messages will be sent",
-      "latency_ms": 309.348,
+      "latency_ms": 100.867,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -859,7 +859,7 @@
         "clarifying_question": null
       },
       "note": "Hot lead: consultation booking conversation queued (simulated)",
-      "latency_ms": 125.533,
+      "latency_ms": 218.862,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -888,7 +888,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Warm lead: personalised follow-up queued (simulated)",
-      "latency_ms": 111.32,
+      "latency_ms": 132.534,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -916,7 +916,7 @@
         "clarifying_question": "Could you share your approximate project budget?"
       },
       "note": "Warm lead: personalised follow-up queued (simulated)",
-      "latency_ms": 109.998,
+      "latency_ms": 157.06,
       "model": "demo-rules-v1 (offline evaluation)"
     },
     {
@@ -942,7 +942,7 @@
         "clarifying_question": null
       },
       "note": "Hot lead: consultation booking conversation queued (simulated)",
-      "latency_ms": 101.314,
+      "latency_ms": 149.758,
       "model": "demo-rules-v1 (offline evaluation)"
     }
   ]

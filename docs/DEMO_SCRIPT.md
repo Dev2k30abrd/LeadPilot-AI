@@ -115,4 +115,4 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/webhooks/leads -Conten
 pytest -q
 python scripts/run_evaluation.py
 ```
-- **What to show:** 34 offline tests passing and reproducible 30-case + 3-probe evaluation metrics in [`EVALUATION_REPORT.md`](../EVALUATION_REPORT.md).
+- **What to show:** 38 offline tests passing and reproducible 30-case + 3-probe evaluation metrics in [`EVALUATION_REPORT.md`](../EVALUATION_REPORT.md).

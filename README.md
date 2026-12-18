@@ -17,7 +17,7 @@ An end-to-end **AI Engineer (AI Workflows)** submission project demonstrating an
   - **Sensitive / Low-Confidence (`< 0.60`):** Escalated to `Handed Over` (`Human Review Queue`).
 - **Safety, Rate Limiting & PII Protection:** Immediate opt-out enforcement (including on duplicate repeat messages), prompt-injection resistance, message caps, sliding-window rate limiting (`429` + `Retry-After`), sanitized `error_queue`, and PII masking in `activities` and logs.
 - **Streamlit CRM Dashboard:** Pipeline table, temperature/status/search filters, lead inspection, audit trail, error queue viewer, and a built-in **Demo Lead Simulator**.
-- **Reproducible Evaluation & Tests:** 34 offline deterministic pytest cases and a 30-case (+3 probe) offline evaluation harness.
+- **Reproducible Evaluation & Tests:** 38 offline deterministic pytest cases and a 30-case (+3 probe) offline evaluation harness.
 
 ## Project Structure
 

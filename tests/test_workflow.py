@@ -252,3 +252,35 @@ def test_invalid_status_transition_rejected(db):
     )
     with pytest.raises(ValueError):
         transition(lead, "New")
+
+
+def test_automated_message_cap_and_missing_contact_info(db):
+    from app.workflow import _send_simulated_followup
+    from app.schemas import Qualification, ScoreResult, LeadTemperature
+
+    lead, dup, _ = process_lead(
+        db,
+        LeadInput(
+            source="instagram",
+            name=None,
+            email=None,
+            phone=None,
+            message="I am the founder. Need an AI chatbot, budget ₹200000, launch in 20 days.",
+        ),
+    )
+    assert not dup
+    assert lead.temperature == "Hot"
+    assert lead.status == "Follow-up Sent"
+    assert lead.automated_message_count == 1
+
+    # Simulate reaching cap (default max = 2), then verify 3rd message is suppressed.
+    lead.automated_message_count = 2
+    db.commit()
+    _send_simulated_followup(db, lead, {"action": "consultation_booking", "outbound_reply": "extra"})
+    assert lead.automated_message_count == 2
+    cap_event = (
+        db.query(Activity)
+        .filter(Activity.lead_id == lead.id, Activity.event_type == "message_suppressed_cap")
+        .first()
+    )
+    assert cap_event is not None
