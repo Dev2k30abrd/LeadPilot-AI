@@ -151,3 +151,4 @@ python scripts/compare_prompts.py
 - **Mini PRD:** [`docs/MINI_PRD.md`](docs/MINI_PRD.md)
 - **Demo Script:** [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md)
 - **Reflection:** [`docs/REFLECTION.md`](docs/REFLECTION.md)
+- **Live Demo** (https://leadpilot-ai-6spqz3mgdkcruzxmsbv3sz.streamlit.app/)
